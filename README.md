@@ -10,8 +10,6 @@ The project focuses on helping creators, businesses, and digital teams generate 
 
 # 📸 Preview
 
-# 📸 Preview
-
 ![AI Video Engine Preview](assets/5F4A4CB3-FEBB-4127-8C70-55CDE1C1A69C.png)
 
 ---
