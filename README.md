@@ -8,21 +8,30 @@ The project focuses on helping creators, businesses, and digital teams generate 
 
 ---
 
+# 📸 Preview
+
+# 📸 Preview
+
+![AI Video Engine Preview](assets/5F4A4CB3-FEBB-4127-8C70-55CDE1C1A69C.png)
+
+---
+
 # ✨ Features
 
 ## 🤖 AI Video Creation
 
 - AI-assisted video generation workflow
-- Creative content automation
-- Video concept development
+- Creative video concept development
 - Script and prompt optimization
+- AI-powered content production
 
 
 ## ⚡ Automation Workflow
 
-- Automated content production pipeline
-- Efficient creative workflow management
-- AI-assisted production process
+- Automated content creation pipeline
+- Efficient production workflow
+- AI-assisted creative process
+- Future-ready automation system
 
 
 ## 🎨 Content Creation Support
@@ -40,10 +49,10 @@ The project focuses on helping creators, businesses, and digital teams generate 
 AI Video Engine explores the integration of:
 
 - Generative AI
-- Prompt Engineering
 - AI Video Generation
-- Content Automation
-- Creative AI Workflow
+- Prompt Engineering
+- Creative Automation
+- AI Content Workflow
 
 
 ---
@@ -59,9 +68,10 @@ AI Video Engine explores the integration of:
 
 ## AI & Automation
 
+- Generative AI Tools
 - AI Models
 - Prompt Engineering
-- Automation Tools
+- Automation Workflows
 
 
 ## Development Tools
@@ -75,7 +85,9 @@ AI Video Engine explores the integration of:
 
 # 📂 Project Vision
 
-AI Video Engine aims to become a creative automation solution that helps individuals and businesses produce digital content with the power of artificial intelligence.
+AI Video Engine aims to become a creative automation platform that helps creators and businesses produce digital content faster using artificial intelligence.
+
+The long-term vision is to combine AI generation, automation workflows, and creator tools into one powerful ecosystem.
 
 ---
 
@@ -85,36 +97,44 @@ AI Video Engine aims to become a creative automation solution that helps individ
 
 ✅ Project foundation  
 ✅ Repository setup  
-✅ Concept development  
+✅ Product concept  
+✅ Documentation
 
 
 ## Future Development
 
 - AI video generation integration
-- Automated editing workflow
-- Content management system
+- Automated video editing workflow
 - Creator dashboard
-- Monetization features
+- Content management system
+- AI agent integration
+- Digital monetization features
 
 
 ---
 
 # 👨‍💻 Creator
 
-**Ilham Fachrudin**
+## Ilham Fachrudin
 
 AI Content Creator | Copywriter | Web3 Builder | AI Automation Enthusiast
 
 
-Portfolio:
+## Portfolio
 
-https://ilhamfachrudin-24.github.io
+🌐 https://ilhamfachrudin-24.github.io
 
 
-GitHub:
+## GitHub
 
-https://github.com/ilhamfachrudin-24
+💻 https://github.com/ilhamfachrudin-24
 
+
+---
+
+# ⭐ About This Project
+
+AI Video Engine represents the future of AI-powered creative production, combining technology, automation, and creativity to build smarter content workflows.
 
 ---
 
